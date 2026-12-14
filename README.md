@@ -92,14 +92,14 @@ Copy your profile URLs into the placeholders below whenever you are ready.
 
 | Social Media | Your Profile URL           |
 | ------------ | -------------------------- |
-| Facebook     | `PASTE_FACEBOOK_URL_HERE`  |
+| Facebook     | `https://www.facebook.com/home.php`  |
 | LinkedIn     | `PASTE_LINKEDIN_URL_HERE`  |
 | Telegram     | `PASTE_TELEGRAM_URL_HERE`  |
 | Instagram    | `PASTE_INSTAGRAM_URL_HERE` |
 | YouTube      | `PASTE_YOUTUBE_URL_HERE`   |
 | X (Twitter)  | `PASTE_X_URL_HERE`         |
 | Website      | `PASTE_WEBSITE_URL_HERE`   |
-| Email        | `YOUR_EMAIL_ADDRESS_HERE`  |
+| Email        | `shahinelectronics66@gmail.com`  |
 
 \<!-- SOCIAL MEDIA BUTTONS  Replace each placeholder with your real URL and remove the HTML comment markers.  \<a href="YOUR_FACEBOOK_URL">   \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" /> \</a> \<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="YOUR_TELEGRAM_URL">   \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a> \<a href="YOUR_INSTAGRAM_URL">   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a> \<a href="YOUR_YOUTUBE_URL">   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" /> \</a> \<a href="YOUR_X_URL">   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" /> \</a> \<a href="mailto\:YOUR_EMAIL_ADDRESS">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> -->
 
